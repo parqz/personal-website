@@ -24,23 +24,24 @@
     language and vision-language models. Much of this work asks a simple question: does a popular
     efficiency idea actually deliver what it promises once it is tested fairly?
   projects:
-    - title: "Does learned rank allocation help LoRA?"
-      status: "Under review, ACL Rolling Review"
-      rows:
-        - label: Question
-          text: >-
-            Methods such as AdaLoRA let importance scores decide which layers get more rank, on the
-            assumption that this spends a fixed parameter budget better than giving every layer the
-            same rank. That assumption had rarely been tested with matched controls.
-        - label: Approach
-          text: >-
-            A controlled study covering both standard and shared-parameter low-rank adapters, with
-            every run paired with fixed-rank and random controls.
-        - label: Finding
-          text: >-
-            Learned rank allocation was never detectably better than a fixed rank at the same
-            parameter budget. The choice of importance score mattered mainly when a trained adapter
-            was compressed in one step.
+    # Hidden while the paper is under review at ACL Rolling Review (anonymity). Remove the "# " to show it again.
+    # - title: "Does learned rank allocation help LoRA?"
+    #   status: "Under review, ACL Rolling Review"
+    #   rows:
+    #     - label: Question
+    #       text: >-
+    #         Methods such as AdaLoRA let importance scores decide which layers get more rank, on the
+    #         assumption that this spends a fixed parameter budget better than giving every layer the
+    #         same rank. That assumption had rarely been tested with matched controls.
+    #     - label: Approach
+    #       text: >-
+    #         A controlled study covering both standard and shared-parameter low-rank adapters, with
+    #         every run paired with fixed-rank and random controls.
+    #     - label: Finding
+    #       text: >-
+    #         Learned rank allocation was never detectably better than a fixed rank at the same
+    #         parameter budget. The choice of importance score mattered mainly when a trained adapter
+    #         was compressed in one step.
     - title: "How should we judge visual-token pruning?"
       status: "Manuscript, 2026"
       rows:
